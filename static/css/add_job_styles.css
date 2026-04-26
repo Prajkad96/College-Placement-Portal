@@ -1,0 +1,102 @@
+/* =========================================================
+   add_job_styles.css
+   ========================================================= */
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f0f4f8, #e8edf5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 560px;
+  padding: 40px 44px;
+  background: #fff;
+  box-shadow: 0 8px 30px rgba(0,0,0,.12);
+  border-radius: 14px;
+}
+
+h2 {
+  font-size: 24px;
+  color: #1a1a2e;
+  margin-bottom: 28px;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: -.3px;
+}
+
+label {
+  display: block;
+  margin-top: 18px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #555;
+  letter-spacing: .3px;
+  text-transform: uppercase;
+}
+
+input[type="text"],
+input[type="date"],
+textarea {
+  width: 100%;
+  padding: 11px 14px;
+  margin-top: 7px;
+  border: 2px solid #dde2ec;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  color: #333;
+  background: #f8f9fc;
+  transition: border-color .25s, box-shadow .25s, background .25s;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: #007bff;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(0,123,255,.1);
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.btn-submit {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin-top: 28px;
+  background: linear-gradient(135deg, #28a745, #1a7a2f);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: .3px;
+  box-shadow: 0 4px 14px rgba(40,167,69,.35);
+  transition: opacity .2s, transform .15s;
+}
+.btn-submit:hover {
+  opacity: .92;
+  transform: translateY(-1px);
+}
+
+.back-link {
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+  color: #007bff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+.back-link:hover { text-decoration: underline; }

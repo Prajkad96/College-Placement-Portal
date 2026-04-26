@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}Student Dashboard – Placement Cell{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/student_welcome.css') }}" />
+{% endblock %}
+
+{% block content %}
+
+<!-- Top bar -->
+<div class="topbar">
+  <h1>🎓 Welcome, Student!</h1>
+  <div class="topbar-actions">
+    <a href="{{ url_for('logout') }}" class="btn-logout">Logout</a>
+  </div>
+</div>
+
+<!-- Main content -->
+<div class="content">
+
+  <div class="section-header">
+    <h2>Job Openings</h2>
+  </div>
+
+  {% if job_postings %}
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Job Title</th>
+          <th>Company</th>
+          <th>Posted Date</th>
+          <th>Application Deadline</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for job in job_postings %}
+        <tr>
+          <td><strong>{{ job['title'] }}</strong></td>
+          <td>{{ job['company'] }}</td>
+          <td>{{ job['posted_date'] }}</td>
+          <td>
+            <span class="badge-deadline">{{ job['application_deadline'] }}</span>
+          </td>
+          <td>
+            <a class="btn-apply"
+               href="{{ url_for('apply_job', job_id=job['id']) }}">
+              Apply
+            </a>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {% else %}
+  <div class="no-data">
+    <span>📋</span>
+    No job openings available right now. Check back soon!
+  </div>
+  {% endif %}
+
+</div>
+{% endblock %}

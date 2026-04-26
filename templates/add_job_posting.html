@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Add New Job Posting{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/add_job_styles.css') }}" />
+{% endblock %}
+
+{% block content %}
+<div class="container">
+  <h2>Add New Job Posting</h2>
+
+  <form action="{{ url_for('add_job') }}" method="POST">
+
+    <label for="title">Job Title:</label>
+    <input type="text" id="title" name="title"
+           placeholder="e.g. Software Engineer" required />
+
+    <label for="company">Company:</label>
+    <input type="text" id="company" name="company"
+           placeholder="e.g. Infosys Ltd." required />
+
+    <label for="description">Description:</label>
+    <textarea id="description" name="description"
+              placeholder="Enter job description, requirements, etc."
+              required></textarea>
+
+    <label for="deadline">Application Deadline:</label>
+    <input type="date" id="deadline" name="deadline" required />
+
+    <button type="submit" class="btn-submit">Add Job Posting</button>
+  </form>
+
+  <a class="back-link" href="{{ url_for('tpo_welcome') }}">← Back to Dashboard</a>
+</div>
+{% endblock %}

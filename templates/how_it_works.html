@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}How College Placement System Works{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/info_pages.css') }}" />
+{% endblock %}
+
+{% block content %}
+<div class="container">
+  <h1 class="dark-title">How College Placement System Works</h1>
+
+  <p>A college placement system facilitates the transition from education to the
+     professional world by providing various services and features:</p>
+
+  <ul>
+    <li>
+      Step 1:<br /><br />
+      <strong>Student Registration:</strong> Students provide their details,
+      such as name, stream, email ID, and skills, which are recorded in the system.
+    </li>
+    <li>
+      Step 2:<br /><br />
+      <strong>Job Listings:</strong> TPO provides information about job openings,
+      including required skills.
+    </li>
+    <li>
+      Step 3:<br /><br />
+      <strong>Matching Students to Jobs:</strong> The system matches students to
+      relevant job listings based on their skills.
+    </li>
+    <li>
+      Step 4:<br /><br />
+      <strong>Students Apply for Jobs:</strong> Students apply for jobs through
+      the system. Once a match is found, students can apply for the job.
+    </li>
+    <li>
+      Step 5:<br /><br />
+      <strong>Interview and Selection:</strong> Interviews are scheduled, and
+      employers select candidates.
+    </li>
+    <li>
+      Step 6:<br /><br />
+      <strong>Job Offers and Placement:</strong> Students receive job offers and
+      are placed in their chosen companies.
+    </li>
+    <li>
+      Step 7:<br /><br />
+      <strong>Feedback and Evaluation:</strong> Feedback is collected from
+      students and employers to improve the system.
+    </li>
+  </ul>
+
+  <p>These features play a vital role in helping students transition successfully
+     into their careers.</p>
+
+  <a class="back-link" href="{{ url_for('index') }}">← Back to Home</a>
+</div>
+{% endblock %}

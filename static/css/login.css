@@ -1,0 +1,142 @@
+/* =========================================================
+   login.css
+   ========================================================= */
+
+body {
+  font-family: 'Helvetica', Arial, sans-serif;
+  background-image: linear-gradient(180deg, #FFD3A5, #FDEDEC);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  padding: 40px 36px;
+  background-color: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,.18);
+  border-radius: 15px;
+  text-align: center;
+}
+
+.logo-area {
+  margin-bottom: 24px;
+}
+
+.logo-icon {
+  font-size: 48px;
+  margin-bottom: 6px;
+}
+
+h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 24px;
+}
+
+label {
+  display: block;
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+  text-align: left;
+  letter-spacing: .3px;
+}
+
+select,
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 7px;
+  border: 2px solid #d0d8e4;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #f7f9fc;
+  color: #333;
+  transition: border-color .25s, background .25s;
+  outline: none;
+  appearance: auto;
+}
+
+select:focus,
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: #007bff;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(0,123,255,.12);
+}
+
+.btn-login {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin-top: 26px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: .4px;
+  transition: opacity .2s, transform .15s;
+  box-shadow: 0 4px 14px rgba(0,123,255,.35);
+}
+
+.btn-login:hover {
+  opacity: .92;
+  transform: translateY(-1px);
+}
+
+.error-message {
+  display: block;
+  margin-top: 14px;
+  color: #dc3545;
+  font-size: 13px;
+  font-weight: 500;
+  background: #fff5f5;
+  border: 1px solid #f5c6cb;
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+.back-link:hover { text-decoration: underline; }
+
+.divider {
+  height: 1px;
+  background: #eee;
+  margin: 22px 0;
+}
+
+.register-links {
+  font-size: 13px;
+  color: #666;
+}
+
+.register-links a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 4px;
+}
+.register-links a:hover { text-decoration: underline; }

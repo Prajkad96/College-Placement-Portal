@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Placement Cell – Login{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}" />
+{% endblock %}
+
+{% block content %}
+<div class="container">
+
+  <div class="logo-area">
+    <div class="logo-icon">🎓</div>
+  </div>
+
+  <h1>Login</h1>
+  <p class="subtitle">Sign in to your Placement Cell account</p>
+
+  <form action="{{ url_for('login') }}" method="POST">
+
+    <label for="userType">User Type:</label>
+    <select name="userType" id="userType">
+      <option value="student">Student</option>
+      <option value="tpo">Training and Placement Officer (TPO)</option>
+    </select>
+
+    <label for="username">Username (Mail ID):</label>
+    <input type="text" id="username" name="username"
+           placeholder="Enter your email" required />
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password"
+           placeholder="Enter your password" required />
+
+    {% if login_error %}
+      <span class="error-message">{{ login_error }}</span>
+    {% endif %}
+
+    <button type="submit" class="btn-login">Login</button>
+  </form>
+
+  <div class="divider"></div>
+
+  <div class="register-links">
+    New here?
+    <a href="{{ url_for('stud_register') }}">Student Register</a>
+    &nbsp;|&nbsp;
+    <a href="{{ url_for('tpo_register') }}">TPO Register</a>
+  </div>
+
+  <a class="back-link" href="{{ url_for('index') }}">← Back to Home</a>
+</div>
+{% endblock %}

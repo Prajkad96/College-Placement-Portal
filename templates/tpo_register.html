@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}TPO Registration{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/tpo_register.css') }}" />
+{% endblock %}
+
+{% block content %}
+<div class="home-container">
+
+  <span class="home-text03">TPO Registration</span>
+
+  <form action="{{ url_for('tpo_reg_process') }}" method="POST"
+        enctype="multipart/form-data">
+    <div class="home-inputs">
+
+      <input type="text"  name="first_name" placeholder="First name"
+             class="input book-input" autocomplete="given-name" required />
+
+      <input type="text"  name="last_name"  placeholder="Last name"
+             class="input book-input" autocomplete="family-name" required />
+
+      <input type="email" name="email"      placeholder="Email"
+             class="input book-input" autocomplete="email" required />
+
+      <input type="tel"   name="phone"      placeholder="Phone"
+             class="input book-input" autocomplete="tel" required />
+
+      <div class="home-date">
+        <input type="date" name="birthdate" id="birthdate"
+               class="input book-input" />
+      </div>
+
+      <input type="password" name="password" placeholder="Create Password"
+             class="input book-input home-textinput5" required />
+
+      <input type="password" name="confirm_password"
+             placeholder="Confirm Password"
+             class="input book-input home-textinput6" required />
+
+      <button class="home-book1 button button-main" type="submit">
+        <span>Submit</span>
+      </button>
+
+    </div>
+  </form>
+
+  <div class="login-link">
+    Already registered? <a href="{{ url_for('login') }}">Login here</a>
+  </div>
+
+</div>
+{% endblock %}

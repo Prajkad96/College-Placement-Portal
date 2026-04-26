@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}Placement Cell{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}" />
+{% endblock %}
+
+{% block content %}
+<div class="home-container">
+
+  <!-- ── Header / Navbar ── -->
+  <div class="home-header">
+    <div class="home-heading">
+      <nav class="navbar-navbar">
+        <div class="navbar-desktop">
+
+          <div class="navbar-main">
+            <div class="navbar-branding">🎓 Placement Cell</div>
+            <div class="navbar-links">
+              <a href="{{ url_for('features') }}"    class="link"><span>Features</span></a>
+              <a href="{{ url_for('how_it_works') }}" class="link"><span>How it works</span></a>
+              <a href="{{ url_for('contact') }}"     class="link"><span>Contact Us</span></a>
+            </div>
+          </div>
+
+          <div class="navbar-quick-actions">
+            <a href="{{ url_for('login') }}" class="navbar-navlink">
+              <div class="navbar-sign-up-btn">
+                <span class="navbar-sign-up">Login</span>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </nav>
+    </div>
+
+    <!-- ── Hero ── -->
+    <div class="home-hero">
+      <div class="home-content">
+        <h1 class="home-title">
+          <span>Welcome to</span><br />
+          <span>our &nbsp;Placement</span><br />
+          <span>Cell &nbsp;Portal.</span>
+        </h1>
+        <span class="home-caption">
+          Our mission is to connect students with exciting career
+          opportunities&nbsp;&nbsp;
+        </span>
+        <div class="home-hero-buttons">
+          <a href="{{ url_for('stud_register') }}" class="home-ios-btn">
+            <span class="home-caption1">Student Registration</span>
+          </a>
+          <a href="{{ url_for('tpo_register') }}" class="home-android-btn">
+            <span class="home-caption2">TPO Registration</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /.home-header -->
+</div><!-- /.home-container -->
+
+<!-- ── Footer ── -->
+<div class="footer-footer">
+  <span class="footer-text">© 2023 SSPMCOE. All Rights Reserved.</span>
+</div>
+{% endblock %}

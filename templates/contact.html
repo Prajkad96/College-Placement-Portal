@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Contact Us{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/contact.css') }}" />
+{% endblock %}
+
+{% block content %}
+<div class="contact-info">
+
+  <a class="back-link" href="{{ url_for('index') }}">← Back to Home</a>
+
+  <div class="section-title">
+    <h3>Contact Information :</h3>
+  </div>
+  <div class="section-content">
+    <p>Address: A/P-Harkul Budruk, State Highway 181, Tal- Kankavali,
+       Sindhudurg, Maharashtra 416602</p>
+    <p>Email: sspmcoeexam@gmail.com</p>
+    <p>Phone: 02367 299 214</p>
+  </div>
+
+  <div class="section-title">
+    <h3>Location Map</h3>
+  </div>
+  <div class="section-content">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3830.1015000250477!2d73.74136257584175!3d16.266567634123362!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc03e02bb1e7a69%3A0xd8c37c70cc44283!2s7P8V%2BJH%2C%20Harkul%20Bk.%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1697892344822!5m2!1sen!2sin"
+      allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+  <div class="section-title">
+    <h3>Business Hours</h3>
+  </div>
+  <div class="section-content business-hours">
+    <p>Tuesday – Friday: 9:30 AM – 5:00 PM</p>
+  </div>
+
+  <div class="section-title">
+    <h3>Response Time</h3>
+  </div>
+  <div class="section-content response-time">
+    <p>We typically respond to inquiries within 24 hours.</p>
+  </div>
+
+</div>
+{% endblock %}

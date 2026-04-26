@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Apply for Job – Placement Cell{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/apply_job.css') }}" />
+{% endblock %}
+
+{% block content %}
+<div class="container">
+
+  {% if error %}
+    <span class="status-icon">⚠️</span>
+    <p class="error">{{ error }}</p>
+    <a class="button" href="{{ url_for('login') }}">Go to Login</a>
+
+  {% elif success %}
+    <span class="status-icon">✅</span>
+    <p class="success">{{ success }}</p>
+    <a class="button" href="{{ url_for('student_welcome') }}">← Back to Job Listings</a>
+  {% endif %}
+
+</div>
+{% endblock %}

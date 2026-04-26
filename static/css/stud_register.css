@@ -1,0 +1,175 @@
+/* =========================================================
+   stud_register.css  (matches original stud_reg_style.css + stud_reg_index.css)
+   ========================================================= */
+
+:root {
+  --dl-color-gray-black: #000000;
+  --dl-color-gray-white: #ffffff;
+}
+
+html { font-family: 'Poppins', sans-serif; font-size: 16px; }
+
+body {
+  background: linear-gradient(135deg, #dff3ff 0%, #f0e5ff 100%);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 48px 20px;
+}
+
+/* ── Card ─────────────────────────────────────────────────── */
+
+.home-container {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.14);
+  padding: 44px 52px;
+  width: 100%;
+  max-width: 520px;
+  animation: fadeInLeft .4s ease;
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* ── Title ────────────────────────────────────────────────── */
+
+.home-text03 {
+  display: block;
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a2e;
+  text-align: center;
+  margin-bottom: 30px;
+  letter-spacing: -.4px;
+}
+
+/* ── Form section ─────────────────────────────────────────── */
+
+.home-book { display: flex; flex-direction: column; }
+
+.home-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Shared input styles */
+.input,
+.book-input,
+.home-select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #dde2ec;
+  border-radius: 9px;
+  font-size: 15px;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background: #f8f9fc;
+  transition: border-color .25s, background .25s, box-shadow .25s;
+  outline: none;
+}
+
+.input:focus,
+.book-input:focus,
+.home-select:focus {
+  border-color: #007bff;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(0,123,255,.1);
+}
+
+.home-select { appearance: auto; cursor: pointer; }
+
+/* Date row */
+.home-date {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.home-date input { flex: 1; }
+
+.home-image {
+  position: absolute;
+  right: 14px;
+  width: 20px;
+  height: 20px;
+  opacity: .5;
+  pointer-events: none;
+}
+
+/* Upload area */
+.home-text04 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+  letter-spacing: .2px;
+}
+
+.home-container1 {
+  background: #f3f5fb;
+  border: 2px dashed #c0cadd;
+  border-radius: 9px;
+  padding: 14px 16px;
+  transition: border-color .2s;
+}
+
+.home-container1:hover { border-color: #007bff; }
+
+.home-container2 { width: 100%; }
+
+input[type="file"] {
+  font-size: 13px;
+  font-family: 'Poppins', sans-serif;
+  color: #555;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* Submit button */
+.home-book1,
+button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #007bff, #0047c0);
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  margin-top: 6px;
+  letter-spacing: .3px;
+  box-shadow: 0 4px 14px rgba(0,123,255,.35);
+  transition: opacity .2s, transform .15s;
+}
+
+.home-book1:hover,
+button[type="submit"]:hover {
+  opacity: .9;
+  transform: translateY(-1px);
+}
+
+/* Login link */
+.login-link {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 13px;
+  color: #777;
+}
+
+.login-link a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.login-link a:hover { text-decoration: underline; }
+
+/* Responsive */
+@media (max-width: 600px) {
+  .home-container { padding: 28px 22px; }
+}

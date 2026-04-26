@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Placement Cell Features{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/info_pages.css') }}" />
+{% endblock %}
+
+{% block content %}
+<div class="container">
+  <h1>Features of the Placement Cell</h1>
+
+  <p>A placement cell offers various services and features to help students and
+     job seekers in their career development:</p>
+
+  <ul>
+    <li>Job Placement Services</li>
+    <li>Internship Programs</li>
+    <li>Career Counseling</li>
+    <li>Resume Building</li>
+    <li>Interview Preparation</li>
+    <li>Soft Skills Development</li>
+    <li>Industry Insights</li>
+    <li>Alumni Network</li>
+    <li>Online Job Portals</li>
+    <li>Career Workshops</li>
+    <li>Internship and Job Alerts</li>
+    <li>Placement Reports</li>
+    <li>Coordinating Recruitment Drives</li>
+    <li>Feedback and Evaluation</li>
+    <li>Personalized Support</li>
+  </ul>
+
+  <p>These features play a crucial role in helping students succeed in their
+     career aspirations.</p>
+
+  <a class="back-link" href="{{ url_for('index') }}">← Back to Home</a>
+</div>
+{% endblock %}
